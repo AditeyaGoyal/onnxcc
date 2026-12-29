@@ -15,7 +15,8 @@ add_executable(unit_tests
     unit/test_op_registry.cpp
     unit/test_tensor_view.cpp
     unit/test_status.cpp
-    unit/test_parser.cpp 
+    unit/test_parser.cpp
+    unit/test_relu.cpp 
     unit/golden_compare.cpp
     unit/test_golden_compare.cpp
     unit/golden_loader.cpp
