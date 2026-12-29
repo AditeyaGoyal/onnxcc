@@ -9,6 +9,7 @@ namespace onnxcc::cli {
     struct DumpOptions {
         std::string model;
         bool show_graph = false;
+        bool show_dot = false;
         bool verbose = false;
     };
 
